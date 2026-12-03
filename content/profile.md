@@ -39,10 +39,13 @@ tags: Kotlin, Android, Spring, Microservices, AI / LLM, RAG
 - Industry-simulated agile environment with daily sprints and team capstone projects.
 tags: HTML/CSS, JavaScript, Java, Spring, Git
 
-### Bachelor's Degree in Management Information Systems | SETEC Institute | Degree
+### Bachelor's Degree in Management Information Systems | SETEC Institute | From 2024
 - Software engineering principles, systems analysis and design, and database management.
 - Business-aligned IT solutions.
 tags: MIS, Databases, Systems Design
+
+### University Studies | Build Bright University (BBU), Phnom Penh | 2023
+- Began university studies in Phnom Penh before continuing at SETEC Institute in 2024.
 
 ## Achievements
 <!-- MOCKUP: sample social posts. Format: "### Title | Platform | Date", then caption, image:, href:. Replace with your real posts. -->
